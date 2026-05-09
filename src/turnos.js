@@ -25,6 +25,14 @@ app.get(
 // Rutas de especialidades
 app.use("/api/v1/especialidades", v1EspecialidadesRutas);
 
+// Manejo de rutas inexistentes
+app.use((req, res) => {
+    res.status(404).json({
+        estado: false,
+        msg: "Ruta no encontrada."
+    });
+});
+
 app.listen(PUERTO, () => {
     console.log(`servidor iniciado OK en puerto ${PUERTO}`);
 });
