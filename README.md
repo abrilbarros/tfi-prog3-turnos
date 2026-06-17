@@ -18,6 +18,12 @@ La documentación interactiva está disponible mediante Swagger cuando el servid
 
 ---
 
+## Video explicativo
+
+🎥 [Ver video en Google Drive](https://drive.google.com/file/d/1aeHsqadoE6dktj0TnQZkkRrcK4QjJ8XI/view?usp=sharing)
+
+---
+
 ## Importante
 
 Para ejecutar correctamente el proyecto, importar la base de datos:
