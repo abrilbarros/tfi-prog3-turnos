@@ -22,7 +22,7 @@ La documentación interactiva está disponible mediante Swagger cuando el servid
 
 Para ejecutar correctamente el proyecto, importar la base de datos:
 
-`database/prog3-turnos-modificado.sql`
+`database/base-grupoI.sql`
 
 Este archivo incluye:
 
